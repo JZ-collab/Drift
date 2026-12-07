@@ -1,0 +1,10 @@
+.build/
+build/
+work/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+python/assets/*.png
+python/assets/*.ico
+Sources/Drift/Resources/AppIcon.icns
